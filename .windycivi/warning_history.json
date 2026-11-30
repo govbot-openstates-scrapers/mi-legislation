@@ -80,5 +80,17 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-11-30": {
+    "warning_count": 15,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "14:54:24 WARNING openstates: no session provided, using active sessions: {'2025-2026'}",
+      "14:58:30 WARNING openstates: Could not fetch roll call document at https://legislature.mi.gov/documents/2025-2026/Journal/Senate/htm/2025-SJ-05-21-046.htm, unable to extract vote",
+      "15:03:00 WARNING openstates: Missing journal link for HR 0195 roll call Roll Call #290 Yeas 56 Nays 42 Excused 0 Not Voting 12, Trying to generate it using journal reference HJ 106 Pg. 0"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
